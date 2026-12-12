@@ -1,6 +1,6 @@
 # Solana memecoin calls — a public record with the misses left in
 
-**15,228 pump.fun token calls**, each with the market cap we called it at, the peak it reached
+**15,355 pump.fun token calls**, each with the market cap we called it at, the peak it reached
 afterwards, and the exact second it was posted publicly. The whole file is hashed and the hash is
 anchored in a Bitcoin block, so no row can be added, edited or back-dated after the fact.
 
@@ -25,10 +25,10 @@ disprove it in three commands: **[smurfetc.github.io/solana-memecoin-calls-datas
 
 | | |
 |---|---|
-| Calls | 15,228 |
-| Period | 2026-06-30 → 2026-12-11 |
-| Median market cap at call time | **$12,084** |
-| Reached 2x | 35.7% |
+| Calls | 15,355 |
+| Period | 2026-06-30 → 2026-12-12 |
+| Median market cap at call time | **$12,048** |
+| Reached 2x | 35.6% |
 | Reached 3x | 21.1% |
 | Reached 5x | 10.8% |
 | Reached 10x | 4.5% |
