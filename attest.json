@@ -1,18 +1,13 @@
 {
- "sha256": "809517b57e3278fbf2686e855b8ba6e5bc05e8f256c4da15ef10b37a91a19658",
- "calls": 16811,
- "stamped_at": 1798171800,
- "stamped_utc": "2026-12-25T04:10:00Z",
+ "sha256": "b79d7eb96898fbe80cb75861d83ee437d1d64f92f59cd69812902de8251091dd",
+ "calls": 16869,
+ "stamped_at": 1798258200,
+ "stamped_utc": "2026-12-26T04:10:00Z",
  "receipts": [
   {
    "calendar": "https://a.pool.opentimestamps.org",
    "file": "calls-a.ots",
    "bytes": 207
-  },
-  {
-   "calendar": "https://b.pool.opentimestamps.org",
-   "file": "calls-b.ots",
-   "bytes": 240
   }
  ]
 }
